@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wildlife Conservation | Protect Wildlife, Preserve Nature</title>
+    <meta
+      name="description"
+      content="A modern wildlife conservation website focused on nature awareness, endangered species, and taking action."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome for social icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8Y+fN7w2R5M5xQ2v5wB4n7x7R+8m2Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <nav class="container nav">
+        <a href="#home" class="logo">Wild<span>life</span></a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme">
+          <span class="toggle-track" aria-hidden="true">
+            <span class="toggle-icon sun">☀</span>
+            <span class="toggle-icon moon">🌙</span>
+            <span class="toggle-knob"></span>
+          </span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content fade-in">
+        <p class="eyebrow">Wildlife Conservation & Nature Awareness</p>
+        <h1>Protect Wildlife, Preserve Nature</h1>
+        <p>
+          Every species plays a role in the balance of life. Join us in safeguarding habitats,
+          restoring ecosystems, and creating a better future for all living beings.
+        </p>
+        <div class="hero-actions">
+          <a href="#animals" class="btn btn-primary">Explore</a>
+          <a href="#involved" class="btn btn-secondary">Donate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Why Wildlife Conservation Matters</h2>
+          <p>
+            Wildlife is essential for healthy ecosystems, climate stability, and biodiversity.
+            Protecting nature means protecting our future.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card slide-up">
+            <div class="icon">🌿</div>
+            <h3>Habitat Protection</h3>
+            <p>
+              Conserving forests, wetlands, and grasslands ensures animals have safe places to live,
+              feed, and reproduce.
+            </p>
+          </article>
+          <article class="about-card slide-up">
+            <div class="icon">🦋</div>
+            <h3>Biodiversity Balance</h3>
+            <p>
+              Each species supports ecosystem health. Protecting one species can strengthen the whole
+              natural web.
+            </p>
+          </article>
+          <article class="about-card slide-up">
+            <div class="icon">🌍</div>
+            <h3>Climate Resilience</h3>
+            <p>
+              Rich ecosystems absorb carbon, regulate water cycles, and reduce the impact of climate
+              change.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Animals -->
+    <section class="section animals" id="animals">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Featured Animals</h2>
+          <p>Meet some iconic species that need urgent conservation efforts.</p>
+        </div>
+
+        <div class="animal-grid">
+          <article class="animal-card slide-up">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=80" alt="Tiger in the wild" />
+            <div class="animal-content">
+              <h3>Tiger</h3>
+              <p>Powerful and endangered, tigers rely on protected forests and anti-poaching action.</p>
+            </div>
+          </article>
+
+          <article class="animal-card slide-up">
+            <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=900&q=80" alt="Elephant in nature" />
+            <div class="animal-content">
+              <h3>Elephant</h3>
+              <p>Gentle giants facing habitat loss and illegal ivory trade across many regions.</p>
+            </div>
+          </article>
+
+          <article class="animal-card slide-up">
+            <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=900&q=80" alt="Panda in forest" />
+            <div class="animal-content">
+              <h3>Panda</h3>
+              <p>A global symbol of conservation success through habitat restoration and care.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Wildlife Gallery</h2>
+          <p>Click an image to view in lightbox mode.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <img class="gallery-item" src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=700&q=80" alt="Fox in snow" />
+          <img class="gallery-item" src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=700&q=80" alt="Lion in the wild" />
+          <img class="gallery-item" src="https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=700&q=80" alt="Bird on branch" />
+          <img class="gallery-item" src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=700&q=80" alt="Leopard close-up" />
+          <img class="gallery-item" src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=700&q=80" alt="Wild horse" />
+          <img class="gallery-item" src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=700&q=80" alt="Bird flying over forest" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section stats parallax" id="stats">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>By The Numbers</h2>
+          <p>Real progress starts with awareness and collective action.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card slide-up">
+            <h3><span class="counter" data-target="42000">0</span>+</h3>
+            <p>Species at risk of extinction</p>
+          </article>
+          <article class="stat-card slide-up">
+            <h3><span class="counter" data-target="100000">0</span>+</h3>
+            <p>Protected areas worldwide</p>
+          </article>
+          <article class="stat-card slide-up">
+            <h3><span class="counter" data-target="10">0</span>M+</h3>
+            <p>Hectares of forest lost yearly</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Involved -->
+    <section class="section involved" id="involved">
+      <div class="container fade-in">
+        <div class="section-title">
+          <h2>Get Involved</h2>
+          <p>Your support can create habitats, save species, and inspire change.</p>
+        </div>
+
+        <div class="involved-actions">
+          <a href="#" class="btn btn-primary">Donate</a>
+          <a href="#" class="btn btn-secondary">Volunteer</a>
+          <a href="#" class="btn btn-outline">Adopt an Animal</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advanced Interactive Components -->
+    <section class="section components" id="components">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Wildlife Story Chapters</h2>
+          <p>Explore the experience chapter by chapter to follow one complete conservation story.</p>
+        </div>
+
+        <!-- 01 Creative text animations + 05 3D typography -->
+        <div class="component-block fade-in">
+          <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 01</span> The Call of Nature</h3>
+          <div class="text-stage">
+            <h2 class="text-3d">Nature Needs You</h2>
+            <p class="animated-sentence">
+              Together we can
+              <span class="word-flip" aria-label="Animated conservation keywords">
+                <span>protect forests</span>
+                <span>save endangered species</span>
+                <span>restore ecosystems</span>
+                <span>inspire future generations</span>
+              </span>
+            </p>
+          </div>
+        </div>
+
+        <!-- 02 Visual timeline -->
+        <div class="component-block slide-up timeline-block">
+          <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 02</span> Milestones of Change</h3>
+          <div class="timeline" id="timelineInteractive">
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card">
+                <h4>2015 · Habitat Mapping</h4>
+                <p>Satellite-based mapping identified high-risk biodiversity zones for intervention.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card">
+                <h4>2018 · Anti-Poaching Programs</h4>
+                <p>Community ranger networks expanded and reduced illegal wildlife trade in key regions.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card">
+                <h4>2022 · Forest Restoration</h4>
+                <p>Large-scale rewilding projects restored native habitats for elephants and big cats.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card">
+                <h4>2026 · People-Powered Conservation</h4>
+                <p>Global volunteering and local action programs are scaling conservation impact.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-info" id="timelineInfo" aria-live="polite">
+            <h4 id="timelineInfoTitle">2015 · Habitat Mapping</h4>
+            <p id="timelineInfoText">Satellite-based mapping identified high-risk biodiversity zones for intervention.</p>
+          </div>
+        </div>
+
+        <div class="components-grid">
+          <!-- 03 3D media cube -->
+          <div class="component-block slide-up">
+            <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 03</span> Faces of the Wild</h3>
+            <div class="cube-scene" id="cubeScene" aria-hidden="true">
+              <div class="media-cube" id="mediaCube">
+                <div class="cube-face front" style="--cube-img:url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="cube-face back" style="--cube-img:url('https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="cube-face right" style="--cube-img:url('https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="cube-face left" style="--cube-img:url('https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="cube-face top" style="--cube-img:url('https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="cube-face bottom" style="--cube-img:url('https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&w=800&q=80')"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 Circular profile layout -->
+          <div class="component-block slide-up">
+            <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 04</span> The Conservation Circle</h3>
+            <div class="profile-circle-wrap" aria-label="Conservation community network">
+              <div class="profile-center">Eco Team</div>
+              <img class="profile-orbit p1" src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=300&q=80" alt="Panda ambassador" />
+              <img class="profile-orbit p2" src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=300&q=80" alt="Lion guardian" />
+              <img class="profile-orbit p3" src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=300&q=80" alt="Tiger protector" />
+              <img class="profile-orbit p4" src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=300&q=80" alt="Parrot educator" />
+              <img class="profile-orbit p5" src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=300&q=80" alt="Elephant ranger" />
+              <img class="profile-orbit p6" src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=300&q=80" alt="Fox tracker" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 06 Interactive information cards -->
+        <div class="component-block slide-up">
+          <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 05</span> Ecosystem Secrets</h3>
+          <div class="info-cards">
+            <article class="info-card">
+              <div class="info-card-inner">
+                <div class="info-front">
+                  <h4>Rainforests</h4>
+                  <p>Hover to learn more</p>
+                </div>
+                <div class="info-back">
+                  <p>Rainforests host over half of Earth’s terrestrial species and regulate global climate.</p>
+                </div>
+              </div>
+            </article>
+            <article class="info-card">
+              <div class="info-card-inner">
+                <div class="info-front">
+                  <h4>Coral Reefs</h4>
+                  <p>Hover to learn more</p>
+                </div>
+                <div class="info-back">
+                  <p>Though covering less than 1% of the ocean floor, reefs support nearly 25% of marine life.</p>
+                </div>
+              </div>
+            </article>
+            <article class="info-card">
+              <div class="info-card-inner">
+                <div class="info-front">
+                  <h4>Wetlands</h4>
+                  <p>Hover to learn more</p>
+                </div>
+                <div class="info-back">
+                  <p>Wetlands filter water, reduce flooding, and provide critical breeding grounds for wildlife.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="components-grid">
+          <!-- 07 Interactive tilt effect -->
+          <div class="component-block slide-up">
+            <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 06</span> Shadow of the Panther</h3>
+            <article class="tilt-card" id="tiltCard">
+              <div class="tilt-overlay"></div>
+              <p class="tilt-hint">Tilt / hover to reveal details</p>
+              <div class="tilt-content">
+                <p class="tilt-tag">Spotlight Species</p>
+                <h4>Black Panther</h4>
+                <p class="panther-intro">
+                  Black panther is a melanistic leopard, famous for stealth, night vision, and silent hunting in dense forests.
+                </p>
+
+                <div class="panther-details" aria-label="Black panther details">
+                  <span class="panther-fact"><strong>Scientific name:</strong> Panthera pardus</span>
+                  <span class="panther-fact"><strong>IUCN status:</strong> Vulnerable (Leopard)</span>
+                  <span class="panther-fact"><strong>Habitat:</strong> Tropical & subtropical forests</span>
+                  <span class="panther-fact"><strong>Threats:</strong> Poaching, habitat fragmentation</span>
+                </div>
+
+                <button class="btn btn-primary">Protect Black Panther Corridors</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- 08 Rotating image showcase -->
+          <div class="component-block slide-up">
+            <h3 class="block-title chapter-title"><span class="chapter-index">Chapter 07</span> Circle of Life</h3>
+            <div class="rotating-showcase" aria-hidden="true">
+              <div class="ring-image r1"></div>
+              <div class="ring-image r2"></div>
+              <div class="ring-image r3"></div>
+              <div class="ring-image r4"></div>
+              <div class="ring-image r5"></div>
+              <div class="ring-image r6"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Wildlife</h3>
+          <p>Together, we can preserve Earth’s most precious wildlife and ecosystems.</p>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <p>Email: hello@wildguard.org</p>
+          <p>Phone: +1 (555) 204-8901</p>
+        </div>
+
+        <div>
+          <h4>Follow Us</h4>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Wildlife. All rights reserved.</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close image">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightboxImage" src="" alt="Expanded wildlife image" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
